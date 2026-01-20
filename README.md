@@ -1,4 +1,4 @@
-# supercode-infra-websocket
+# x0-infra-websocket
 
 本文档介绍如何使用WebSocket与`infra-websocket`服务进行通信。WebSocket是一种基于TCP的通信协议，提供了全双工、实时的双向通信能力。与HTTP不同，WebSocket允许服务器主动向客户端推送消息，而不需要客户端明确地发送请求。
 
