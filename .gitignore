@@ -1,0 +1,12 @@
+.settings
+target
+.classpath
+.project
+/logs/
+.idea/
+nas/
+.DS_Store
+*.iml
+.run
+
+
